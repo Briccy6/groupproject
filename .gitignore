@@ -1,0 +1,9 @@
+# Secrets / environment-specific config
+config/database.hosting.php
+config/database.php
+.env
+
+# Uploaded files
+uploads/employees/*
+!uploads/employees/.htaccess
+!uploads/.htaccess
